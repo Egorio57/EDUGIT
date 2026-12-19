@@ -1,0 +1,7 @@
+Отчёт по практической работе 
+ 
+Ссылка на репозиторий: https://gitverse.ru/Egorio57/EDUGIT.git 
+История коммитов: 
+1a731c6 readme
+eed4066 Update: README.md
+98004ba Initial commit
